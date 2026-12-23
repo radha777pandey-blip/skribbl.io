@@ -1,0 +1,63 @@
+:root {
+  --bg-top: #1d4ed8;
+  --bg-bottom: #38bdf8;
+  --card-bg: #ffffff;
+  --panel-bg: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-color: #cbd5e1;
+  --border-strong: #1e293b;
+
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --green: #16a34a;
+  --green-dark: #15803d;
+  --orange: #f97316;
+  --orange-dark: #c2410c;
+  --amber: #f59e0b;
+  --amber-dark: #b45309;
+  --slate: #64748b;
+  --slate-dark: #475569;
+  --purple: #7c3aed;
+
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-text: #991b1b;
+  --info-bg: #dbeafe;
+  --info-border: #93c5fd;
+  --info-text: #1e40af;
+
+  --radius-card: 20px;
+  --radius-panel: 14px;
+  --radius-btn: 12px;
+  --shadow-card: 0 18px 40px rgb(15 23 42 / 24%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial,
+    sans-serif;
+  color: var(--text-primary);
+  line-height: 1.45;
+  background-color: var(--bg-top);
+  background-image:
+    radial-gradient(circle at 20px 20px, rgb(255 255 255 / 12%) 2px, transparent 0),
+    linear-gradient(155deg, var(--bg-top) 0%, #2563eb 52%, var(--bg-bottom) 100%);
+  background-size: 40px 40px, 100% 100%;
+  background-attachment: fixed;
+}
+
+button,
+input {
+  font-family: inherit;
+}

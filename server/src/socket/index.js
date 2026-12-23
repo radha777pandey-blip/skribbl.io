@@ -1,0 +1,27 @@
+import { Server } from 'socket.io';
+import { env } from '../config/env.js';
+import { RoomManager } from '../game/RoomManager.js';
+import { SOCKET_EVENTS } from '../utils/events.js';
+import { registerConnectionHandlers } from './handlers/connection.handler.js';
+import { registerGameHandlers } from './handlers/game.handler.js';
+import { registerRoomHandlers } from './handlers/room.handler.js';
+
+export const createSocketServer = (httpServer) => {
+  const io = new Server(httpServer, {
+    cors: {
+      origin: env.clientOrigins,
+      methods: ['GET', 'POST'],
+      credentials: true,
+    },
+  });
+
+  const roomManager = new RoomManager();
+
+  io.on(SOCKET_EVENTS.CONNECTION, (socket) => {
+    registerConnectionHandlers(io, socket);
+    registerRoomHandlers(io, socket, roomManager);
+    registerGameHandlers(io, socket, roomManager);
+  });
+
+  return io;
+};
