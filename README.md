@@ -54,47 +54,6 @@ Players can create or join rooms, draw words on a shared canvas, and compete wit
 ### Responsive Design
 The interface supports desktop, tablet, and mobile screens.
 
-## Project Structure
-
-
-skribbl-clone/
-├── client/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── hooks/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   ├── styles/
-│   │   └── utils/
-│   ├── index.html
-│   └── vite.config.js
-│
-├── server/
-│   └── src/
-│       ├── config/
-│       ├── game/
-│       ├── routes/
-│       ├── socket/
-│       ├── utils/
-│       ├── app.js
-│       └── index.js
-│
-├── tests/
-│   ├── run-all.mjs
-│   ├── verify-rooms.mjs
-│   ├── verify-usernames.mjs
-│   ├── verify-visibility.mjs
-│   ├── verify-chat.mjs
-│   ├── verify-announcements.mjs
-│   ├── verify-canvas.mjs
-│   ├── verify-hints.mjs
-│   ├── verify-game.mjs
-│   └── verify-security-and-fixes.mjs
-│
-├── package.json
-└── README.md
-
-
 ## Getting Started
 
 ### Prerequisites
