@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: skribbl-clone
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm --prefix server install --omit=dev && npm --prefix client install --include=dev && npm --prefix client run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
