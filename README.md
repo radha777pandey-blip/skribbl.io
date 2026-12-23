@@ -1,10 +1,16 @@
-#Skribbl Clone
+# Skribbl Clone
 
 A real-time multiplayer drawing and guessing game inspired by [skribbl.io](https://skribbl.io).
 
 Players can create or join rooms, draw words on a shared canvas, and compete with others by guessing correctly before the timer runs out.
 
-#Tech Stack
+## Live Demo
+
+Play here: [https://skribbl-clone-5cjs.onrender.com](https://skribbl-clone-5cjs.onrender.com)
+
+*(Hosted on Render's free tier — the first load after inactivity may take 30–60 seconds to wake up.)*
+
+## Tech Stack
 
 - Frontend: React 19, Vite 6, JavaScript, HTML5 Canvas, CSS3
 - Backend: Node.js, Express.js
@@ -65,12 +71,16 @@ Make sure you have the following installed:
 
 ### 1. Clone the Repository
 
-git clone <your-repository-url>
+```bash
+git clone https://github.com/radha777pandey-blip/skribbl.io.git
 cd skribbl-clone
+```
 
 ### 2. Install Dependencies
 
+```bash
 npm run install:all
+```
 
 ### 3. Configure Environment Variables
 
@@ -107,15 +117,15 @@ The Express server serves the production frontend from `client/dist`.
 
 ## Available Commands
 
-  Command              |  Description 
-
-  npm run install:all | Install all project dependencies 
-  npm run dev         | Start frontend and backend 
-  npm run dev:server  | Start only the backend 
-  npm run dev:client  | Start only the frontend 
-  npm run build       | Build the frontend 
-  npm start           | Start the production server 
-  npm test            | Run all automated tests 
+| Command | Description |
+| --- | --- |
+| `npm run install:all` | Install all project dependencies |
+| `npm run dev` | Start frontend and backend |
+| `npm run dev:server` | Start only the backend |
+| `npm run dev:client` | Start only the frontend |
+| `npm run build` | Build the frontend |
+| `npm start` | Start the production server |
+| `npm test` | Run all automated tests |
 
 ## Testing
 
